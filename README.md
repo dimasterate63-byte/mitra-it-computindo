@@ -1,6 +1,6 @@
-# ByteBengkel
+# MITRA IT COMPUTINDO
 
-Template halaman toko untuk katalog laptop, komputer, jual beli perangkat, dan layanan servis. Dibuat dengan HTML dan CSS sederhana.
+Template halaman toko untuk katalog laptop, komputer, jual beli perangkat, dan layanan servis MITRA IT COMPUTINDO. Dibuat dengan HTML dan CSS sederhana.
 
 ## File
 
@@ -9,7 +9,9 @@ Template halaman toko untuk katalog laptop, komputer, jual beli perangkat, dan l
 
 ## Sesuaikan sebelum dipakai
 
-- Ganti nama ByteBengkel dan teks promosi dengan identitas toko.
+- Ganti teks promosi dan informasi kontak sesuai identitas toko.
+- Ganti penanda inisial MI di header dengan file logo resmi saat tersedia.
+- Tambahkan alamat, nomor telepon, dan jam operasional setiap cabang.
 - Ganti nama barang, spesifikasi, kondisi, dan semua harga contoh dengan stok nyata.
 - Ganti halo@example.com dengan email toko.
 - Sesuaikan daftar layanan, biaya, dan informasi garansi.
