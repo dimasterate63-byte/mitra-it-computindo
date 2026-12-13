@@ -10,7 +10,7 @@ Template halaman toko untuk katalog laptop, komputer, jual beli perangkat, dan l
 ## Sesuaikan sebelum dipakai
 
 - Ganti teks promosi dan informasi kontak sesuai identitas toko.
-- Ganti penanda inisial MI di header dengan file logo resmi saat tersedia.
+- Logo toko berada di assets/logo-mitra-it-computindo.jpeg dan digunakan di header serta footer.
 - Tambahkan alamat, nomor telepon, dan jam operasional setiap cabang.
 - Ganti nama barang, spesifikasi, kondisi, dan semua harga contoh dengan stok nyata.
 - Ganti halo@example.com dengan email toko.
