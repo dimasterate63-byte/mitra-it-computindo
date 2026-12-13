@@ -84,7 +84,7 @@ a { color: inherit; text-decoration: none; }
 .trust-number { color: var(--blue); font-size: 10px; font-weight: 850; }
 .about-section { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: center; padding-top: 78px; padding-bottom: 78px; border-bottom: 1px solid var(--line); }
 .about-copy h2 { max-width: 580px; margin: 0; font-size: clamp(30px, 4vw, 42px); line-height: 1.1; letter-spacing: -2px; }
-.about-copy > p:last-child { max-width: 580px; margin: 15px 0 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.about-copy .about-description { max-width: 580px; margin: 14px 0 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
 .about-points { display: grid; gap: 10px; }
 .about-points div { display: flex; align-items: center; gap: 14px; padding: 13px 16px; border: 1px solid var(--line); border-radius: 9px; background: #fff; }
 .about-points span { color: var(--blue); font-size: 10px; font-weight: 850; }
