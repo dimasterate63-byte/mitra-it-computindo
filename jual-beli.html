@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Isi formulir jual atau tukar tambah laptop MITRA IT COMPUTINDO.">
+  <title>MITRA IT COMPUTINDO</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="jual-beli.js" defer></script>
+</head>
+<body class="wizard-page">
+  <header class="topbar">
+    <a class="brand" href="index.html#beranda" aria-label="MITRA IT COMPUTINDO, beranda">
+      <span class="brand-logo-frame"><img src="assets/logo-mitra-it-computindo.jpeg" alt="Logo MITRA IT COMPUTINDO"></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="layanan.html">Layanan</a>
+      <a href="cabang.html">Cabang</a>
+    </nav>
+  </header>
+
+  <main class="wizard-main">
+    <section class="wizard-intro">
+      <p class="eyebrow"><span class="status-dot"></span> JUAL / TUKAR TAMBAH LAPTOP</p>
+      <h1>Ceritakan kondisi laptopmu.</h1>
+    </section>
+
+    <form class="laptop-wizard" id="laptopWizard" novalidate>
+      <div class="wizard-topline">
+        <div>
+          <p class="wizard-kicker">FORMULIR JUAL BELI</p>
+          <h2 id="stepTitle">Pilih brand laptop</h2>
+        </div>
+        <p class="wizard-count" id="stepCount" aria-live="polite">Langkah 1 dari 8</p>
+      </div>
+      <div class="wizard-progress" role="progressbar" aria-label="Kemajuan formulir" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1">
+        <span id="progressFill"></span>
+      </div>
+
+      <div class="wizard-error" id="wizardError" role="alert" hidden></div>
+
+      <fieldset class="wizard-step is-active" data-title="Pilih brand laptop">
+        <legend>Pilih brand laptop</legend>
+        <p class="step-hint">Pilih merek laptop yang ingin dijual atau ditukar tambah.</p>
+        <div class="choice-grid brand-grid">
+          <label class="choice-card brand-choice"><input type="radio" name="brand" value="ASUS" required><span class="choice-visual"><img src="https://ik.imagekit.io/6cdnasues/8DRr7MCwbIULzo9BeVVUTTxjqQPtkVI379pOPbf3.png" alt=""> </span><span>ASUS</span></label>
+          <label class="choice-card brand-choice"><input type="radio" name="brand" value="ACER" required><span class="choice-visual"><img src="https://ik.imagekit.io/6cdnasues/YKVAf9SMXizpY0DJys10qo46j3rpfAtBThkXj8SQ.png" alt=""></span><span>ACER</span></label>
+          <label class="choice-card brand-choice"><input type="radio" name="brand" value="LENOVO" required><span class="choice-visual"><img src="https://ik.imagekit.io/6cdnasues/ZAeYWEKPK6cGTX14INsvMnjIrJsjlsuUIcDe8aNo.png" alt=""></span><span>LENOVO</span></label>
+          <label class="choice-card brand-choice"><input type="radio" name="brand" value="DELL" required><span class="choice-visual"><img src="https://ik.imagekit.io/6cdnasues/0BUWlSh4u7ZpugdbJWOC52ETJAghjX3fs5JT7Aru.png" alt=""></span><span>DELL</span></label>
+          <label class="choice-card brand-choice"><input type="radio" name="brand" value="HP" required><span class="choice-visual"><img src="https://ik.imagekit.io/6cdnasues/s6Pf1fQv9lqWpa26xAMDKjReeMGArP8dvMDcmmV7.png" alt=""></span><span>HP</span></label>
+          <label class="choice-card brand-choice"><input type="radio" name="brand" value="MSI" required><span class="choice-visual"><img src="https://ik.imagekit.io/6cdnasues/r6kcRr506XHUFGlVxbXCBwDgxtwaf6HtAnipJzJr.png" alt=""></span><span>MSI</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="wizard-step" data-title="Pilih series laptop" hidden>
+        <legend>Pilih series laptop</legend>
+        <p class="step-hint">Pilih kategori yang paling mendekati laptopmu.</p>
+        <div class="choice-grid two-choice-grid">
+          <label class="choice-card large-choice"><input type="radio" name="series" value="Gaming / Ultrabook" required><span class="choice-icon" aria-hidden="true">✦</span><span class="choice-name">Gaming / Ultrabook</span><span class="choice-detail">Laptop gaming atau laptop tipis premium</span></label>
+          <label class="choice-card large-choice"><input type="radio" name="series" value="Standar" required><span class="choice-icon" aria-hidden="true">▰</span><span class="choice-name">Standar</span><span class="choice-detail">Laptop untuk kebutuhan harian, belajar, atau kerja</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="wizard-step" data-title="Pilih processor" hidden>
+        <legend>Pilih processor</legend>
+        <p class="step-hint">Kalau belum tahu, tanyakan ke admin setelah mengirim formulir.</p>
+        <div class="choice-grid processor-grid">
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="Intel Celeron" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/intel.png" alt=""></span><span>Intel Celeron</span></label>
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="Intel Pentium Silver" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/intel.png" alt=""></span><span>Intel Pentium Silver</span></label>
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="Intel Pentium Gold" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/intel.png" alt=""></span><span>Intel Pentium Gold</span></label>
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="Intel i3" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/intel.png" alt=""></span><span>Intel i3</span></label>
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="Intel i5" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/intel.png" alt=""></span><span>Intel i5</span></label>
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="Intel i7" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/intel.png" alt=""></span><span>Intel i7</span></label>
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="AMD Ryzen 3" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/ryzen.png" alt=""></span><span>AMD Ryzen 3</span></label>
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="AMD Ryzen 5" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/ryzen.png" alt=""></span><span>AMD Ryzen 5</span></label>
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="AMD Ryzen 7" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/ryzen.png" alt=""></span><span>AMD Ryzen 7</span></label>
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="AMD Athlon Silver" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/amd.png" alt=""></span><span>AMD Athlon Silver</span></label>
+          <label class="choice-card processor-choice"><input type="radio" name="processor" value="AMD Athlon Gold" required><span class="processor-mark"><img src="https://layanan.teknisigo.com/assets/img/jual-laptop/amd.png" alt=""></span><span>AMD Athlon Gold</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="wizard-step" data-title="Pilih generasi processor" hidden>
+        <legend>Pilih generasi processor</legend>
+        <p class="step-hint">Pilih generasi jika diketahui, atau pilih “Belum tahu”.</p>
+        <div class="choice-grid generation-grid">
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="1st Generation" required><span>1st Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="2nd Generation" required><span>2nd Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="3rd Generation" required><span>3rd Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="4th Generation" required><span>4th Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="5th Generation" required><span>5th Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="6th Generation" required><span>6th Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="7th Generation" required><span>7th Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="8th Generation" required><span>8th Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="9th Generation" required><span>9th Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="10th Generation" required><span>10th Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="11th Generation" required><span>11th Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="12th Generation" required><span>12th Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="13th Generation" required><span>13th Generation</span></label>
+          <label class="choice-card compact-choice"><input type="radio" name="generation" value="14th Generation" required><span>14th Generation</span></label>
+          <label class="choice-card compact-choice choice-muted"><input type="radio" name="generation" value="Belum tahu" required><span>Belum tahu</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="wizard-step" data-title="Pilih kondisi laptop" hidden>
+        <legend>Pilih kondisi laptop</legend>
+        <p class="step-hint">Pilih “Normal” jika berfungsi, atau “Ada kerusakan” jika ada keluhan.</p>
+        <div class="choice-grid two-choice-grid">
+          <label class="choice-card large-choice"><input type="radio" name="condition" value="Normal" required><span class="choice-icon" aria-hidden="true">✓</span><span class="choice-name">Normal</span><span class="choice-detail">Laptop berfungsi dengan baik</span></label>
+          <label class="choice-card large-choice"><input type="radio" name="condition" value="Ada kerusakan" required><span class="choice-icon damage-icon" aria-hidden="true">!</span><span class="choice-name">Ada kerusakan</span><span class="choice-detail">Ada bagian atau fungsi yang bermasalah</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="wizard-step" data-title="Pilih kerusakan" hidden>
+        <legend>Pilih kerusakan</legend>
+        <p class="step-hint">Bisa pilih lebih dari satu. Jika normal, pilih kondisi “Normal” di langkah sebelumnya.</p>
+        <div class="choice-grid damage-grid">
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="Normal"><span>Normal</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="Scratchs (Lecet)"><span>Scratchs (Lecet)</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="Engsel Rusak"><span>Engsel rusak</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="Touchpad Rusak"><span>Touchpad rusak</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="LCD Rusak"><span>LCD rusak</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="Dent (Penyok)"><span>Dent (penyok)</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="Speaker Sember"><span>Speaker sember</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="Baterai Drop"><span>Baterai drop</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="White Spot"><span>White spot</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="Masih Pakai Hardisk"><span>Masih pakai hard disk</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="Keyboard Rusak"><span>Keyboard rusak</span></label>
+          <label class="choice-card damage-choice"><input type="checkbox" name="damage" value="Kamera Rusak"><span>Kamera rusak</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="wizard-step" data-title="Data diri" hidden>
+        <legend>Data diri</legend>
+        <p class="step-hint">Admin akan menghubungimu melalui nomor WhatsApp ini.</p>
+        <div class="form-fields">
+          <label class="form-label">Keperluan <span>*</span>
+            <select name="purpose" required>
+              <option value="">Pilih keperluan</option>
+              <option value="Jual laptop">Jual laptop</option>
+              <option value="Tukar tambah laptop">Tukar tambah laptop</option>
+            </select>
+          </label>
+          <label class="form-label">Nama lengkap <span>*</span>
+            <input type="text" name="fullName" autocomplete="name" placeholder="Nama kamu" required>
+          </label>
+          <label class="form-label">Merek / model laptop
+            <input type="text" name="model" placeholder="Contoh: ASUS VivoBook 14">
+          </label>
+          <label class="form-label">Nomor WhatsApp <span>*</span>
+            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="Contoh: 0812 3456 7890" required>
+          </label>
+        </div>
+        <p class="privacy-note">Data formulir tidak disimpan di website. Detailnya hanya dimasukkan ke pesan WhatsApp yang kamu kirim.</p>
+      </fieldset>
+
+      <section class="wizard-step wizard-summary" data-title="Periksa ringkasan" aria-labelledby="summaryHeading" hidden>
+        <h3 id="summaryHeading">Periksa detail sebelum dikirim</h3>
+        <p class="step-hint">Pastikan informasinya sudah benar. Kamu masih bisa kembali untuk mengubah pilihan.</p>
+        <dl class="summary-list" id="summaryList"></dl>
+        <p class="privacy-note">Saat tombol diklik, WhatsApp akan terbuka ke admin MITRA IT COMPUTINDO di 0852-1081-8500.</p>
+      </section>
+
+      <div class="wizard-controls">
+        <button class="button button-outline wizard-back" type="button" id="backButton">← Kembali</button>
+        <button class="button wizard-next" type="button" id="nextButton">Selanjutnya <span aria-hidden="true">→</span></button>
+        <a class="button button-whatsapp wizard-send" id="sendButton" href="https://wa.me/6285210818500" target="_blank" rel="noopener noreferrer" hidden>Kirim ke WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+    </form>
+
+    <p class="wizard-footer-note"><a href="index.html#jual-beli">← Kembali ke beranda</a></p>
+  </main>
+</body>
+</html>
